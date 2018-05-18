@@ -2,7 +2,9 @@
 
 ### 1) Select the file you want to edit
 
-Note that content that is not in a post (i.e., contributors) lives in the [data folder](https://prose.io/#swat-ds/fps.swarthmore.edu/tree/master/_data)
+Note that content that is not in a post (i.e., contributors) lives in the [data folder](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_data).
+
+Content associated with individual works can be edited from the [works folder](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_works).
 
 ### 2) Edit using Markdown
 
