@@ -2,7 +2,7 @@
 
 ### 1) Select the file you want to edit
 
-Note that content that is not in a post (i.e., translation text, contributor information) lives in the [data folder](https://prose.io/#swat-ds/fps.swarthmore.edu/tree/master/_data)
+Note that content that is not in a post (i.e., contributors) lives in the [data folder](https://prose.io/#swat-ds/fps.swarthmore.edu/tree/master/_data)
 
 ### 2) Edit using Markdown
 
@@ -14,15 +14,7 @@ Here's a useful Markdown [cheatsheet](https://github.com/adam-p/markdown-here/wi
 
 ### 3) Edit the metadata
 
-The third option in the sidebar menu allows users to edit the metadata for the post including:
-
-- **Date:** Usually won't have to touch this. Editing this will change the order posts appear. Use YYYY-MM-DD format.
-- **Language:** Sets the base language of the post. See above for including blocks of text in a different language.
-- **Categories:** Sets whether the post is an `Event` or a `Work`. As we get more content we will add more categories.
-- **Tags:** Choose as many contributors as necessary. You may also add new tags.
-- **Grid thumbnail image:** Filename of uploaded image to appear as grid thumbnail on homepage. If no file indicated, will use the first gallery image. See page on uploading media.
-- **Gallery Images:** Enter the filenames of uploaded images. These will appear in a gallery above the post content.
-- **Published:** Uncheck box if not ready to be published.
+The third option in the sidebar menu allows users to edit the metadata for the post or work. If these are not filled out, content may not appear as expected on the site.
 
 ### 4) Save! 
 
