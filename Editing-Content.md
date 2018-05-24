@@ -2,9 +2,11 @@
 
 ### 1) Select the file you want to edit
 
-Note that content that is not in a post (i.e., contributors) lives in the [data folder](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_data).
+### [For update and events posts](prose.io/#lifelines-project/howarewefree.org)
 
-Content associated with individual works can be edited from the [works folder](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_works).
+### [For data associated with works (for example, pull quotes)](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_works)
+
+### [For contributors' bios and images](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_data/contributors.yml)
 
 ### 2) Edit using Markdown
 
