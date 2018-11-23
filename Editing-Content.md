@@ -2,11 +2,18 @@
 
 ### 1) Select the file you want to edit
 
-### [For update and events posts](prose.io/#lifelines-project/howarewefree.org)
+Here are links to folders with the different kinds of content on the site:
 
-### [For data associated with works (for example, pull quotes)](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_works)
+- [Responses](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_responses)
+- [Collaborators' bios and images](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_data/contributors.yml)
+- [Art Works metadata (for example, pull quotes, how they appear in the gallery)](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_works)
+- [For update and events posts](prose.io/#lifelines-project/howarewefree.org)
 
-### [For contributors' bios and images](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_data/contributors.yml)
+Editing specific pages:
+
+- [About](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_pages/about.md)
+- [Get Involved](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_pages/get-involved.md)
+
 
 ### 2) Edit using Markdown
 
