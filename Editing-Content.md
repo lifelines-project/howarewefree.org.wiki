@@ -4,7 +4,8 @@
 
 Here are links to folders with the different kinds of content on the site:
 
-- [Responses](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_responses)
+- [Responses](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_responses)
+- [Interviews](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_interviews)
 - [Collaborators' bios and images](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_data/contributors.yml)
 - [Art Works metadata (for example, pull quotes, how they appear in the gallery)](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_works)
 - [For update and events posts](prose.io/#lifelines-project/howarewefree.org)
@@ -12,7 +13,7 @@ Here are links to folders with the different kinds of content on the site:
 Editing specific pages:
 
 - [About](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_pages/about.md)
-- [Get Involved](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_pages/get-involved.md)
+- [Get Involved](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_pages/get-involved.md)
 
 
 ### 2) Edit using Markdown
