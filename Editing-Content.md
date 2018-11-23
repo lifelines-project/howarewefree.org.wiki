@@ -13,6 +13,7 @@ Here are links to folders with the different kinds of content on the site:
 Editing specific pages:
 
 - [About](https://prose.io/#lifelines-project/howarewefree.org/edit/master/_pages/about.md)
+- [DBI](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_pages/death-by-incarceration.md)
 - [Get Involved](https://prose.io/#lifelines-project/howarewefree.org/tree/master/_pages/get-involved.md)
 
 
